@@ -36,5 +36,5 @@ I see this as a lesson in defining a precise engineering objective. Rather than 
 
 ## Publication links
 
-Add the URL of your matching Medium article after publication. Keep this as a paper-review and educational-analysis entry rather than presenting it as original scientific research.
+https://biodecoded27.medium.com/editing-dna-without-cutting-it-in-two-92d52f872ae6
 
